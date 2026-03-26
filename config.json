@@ -1,0 +1,114 @@
+{
+  "server": {
+    "name": "CubynSMP",
+    "description": "CubynSMP is an Economy Survival Minecraft server inspired by the gameplay style of DonutSMP. Players earn money, trade items, build bases, and compete with others in a player-driven economy.",
+    "ip": "play.cubyn.xyz",
+    "port": "25612",
+    "discordLink": "https://discord.gg/XaUBr97NUW"
+  },
+  "features": [
+    "Player economy system",
+    "Trading system",
+    "Survival gameplay",
+    "Money grinding and progression",
+    "Balanced PvP mechanics"
+  ],
+  "ranks": [
+    {
+      "name": "VIP",
+      "price": "₱50",
+      "duration": "30 days",
+      "color": "#FFA500",
+      "perks": [
+        "2x Homes",
+        "10x Concurrent Auctions",
+        "/grindstone Command",
+        "/disposal Command",
+        "/ec Command",
+        "/kit Command"
+      ]
+    },
+    {
+      "name": "MVP",
+      "price": "₱100",
+      "duration": "30 days",
+      "color": "#87CEEB",
+      "perks": [
+        "3x Homes",
+        "15x Concurrent Auctions",
+        "/cartographytable Command",
+        "/stonecutter Command",
+        "/disposal Command",
+        "/craft Command",
+        "/grindstone Command",
+        "/kit Command"
+      ]
+    },
+    {
+      "name": "PRO",
+      "price": "₱150",
+      "duration": "30 days",
+      "color": "linear-gradient(135deg, #FF4500, #FFA500)",
+      "perks": [
+        "4x Homes",
+        "20x Concurrent Auctions",
+        "/craft Command",
+        "/ec Command",
+        "/disposal Command",
+        "/stonecutter Command",
+        "/grindstone Command",
+        "/repair Command",
+        "/anvil Command",
+        "/cartographytable Command",
+        "/kit Command"
+      ]
+    },
+    {
+      "name": "ELITE",
+      "price": "₱200",
+      "duration": "30 days",
+      "color": "#FF0000",
+      "perks": [
+        "5x Homes",
+        "25x Concurrent Auctions",
+        "/craft Command",
+        "/ec Command",
+        "/disposal Command",
+        "/stonecutter Command",
+        "/grindstone Command",
+        "/anvil Command",
+        "/smithingtable Command",
+        "/cartographytable Command",
+        "/repair Command",
+        "/ptime Command",
+        "/kit Command"
+      ]
+    },
+    {
+      "name": "LEGEND",
+      "price": "₱400",
+      "duration": "30 days",
+      "color": "linear-gradient(135deg, #FF4500, #FFA500)",
+      "perks": [
+        "7x Homes",
+        "30x Concurrent Auctions",
+        "/craft Command",
+        "/cartographytable Command",
+        "/ec Command",
+        "/stonecutter Command",
+        "/grindstone Command",
+        "/anvil Command",
+        "/smithingtable Command",
+        "/ptime Command",
+        "/pweather Command",
+        "/repair Command",
+        "/near Command",
+        "/kit Command"
+      ]
+    }
+  ],
+  "admin": {
+    "username": "admin",
+    "password": "cubyn2026"
+  }
+}

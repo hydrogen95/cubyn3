@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CubynSMP - Minecraft Economy Survival Server</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Animated Background -->
+  <div class="animated-bg"></div>
+  
+  <!-- Floating Particles -->
+  <div class="particles">
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <img src="logo.png" alt="CubynSMP Logo">
+      </a>
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#status" class="nav-link">Status</a></li>
+        <li><a href="#ranks" class="nav-link">Ranks</a></li>
+        <li><a href="https://discord.gg/XaUBr97NUW" class="nav-link discord-link" target="_blank">Discord</a></li>
+      </ul>
+      <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <img src="logo.png" alt="CubynSMP" class="hero-logo">
+        <h1 class="hero-title">CubynSMP</h1>
+        <p class="hero-description" id="server-description">
+          CubynSMP is an Economy Survival Minecraft server inspired by the gameplay style of DonutSMP. 
+          Players earn money, trade items, build bases, and compete with others in a player-driven economy.
+        </p>
+        <div class="server-ip-box">
+          <span class="ip-label">Server IP:</span>
+          <span class="ip-address" id="server-ip">play.cubyn.xyz</span>
+          <button class="copy-btn" onclick="copyIP()">Copy</button>
+        </div>
+        <div class="hero-buttons">
+          <a href="#status" class="btn btn-primary">Join Server</a>
+          <a href="#ranks" class="btn btn-secondary">View Ranks</a>
+          <a href="https://discord.gg/XaUBr97NUW" class="btn btn-discord" target="_blank">Join Discord</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Server Status Section -->
+  <section id="status" class="status-section">
+    <div class="container">
+      <h2 class="section-title reveal">Server Status</h2>
+      <div class="status-grid reveal">
+        <div class="status-card">
+          <div class="status-indicator" id="status-indicator">
+            <span class="status-dot"></span>
+            <span class="status-text" id="status-text">Checking...</span>
+          </div>
+        </div>
+        <div class="status-card">
+          <div class="status-number" id="players-online">-</div>
+          <div class="status-label">Players Online</div>
+        </div>
+        <div class="status-card">
+          <div class="status-number" id="max-players">-</div>
+          <div class="status-label">Max Players</div>
+        </div>
+        <div class="status-card">
+          <div class="status-number" id="server-version">-</div>
+          <div class="status-label">Version</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features-section">
+    <div class="container">
+      <h2 class="section-title reveal">Server Features</h2>
+      <div class="features-grid" id="features-grid">
+        <div class="feature-card reveal">
+          <div class="feature-icon">💰</div>
+          <h3>Player Economy</h3>
+          <p>Earn money, trade items, and build your wealth in our player-driven economy system.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🤝</div>
+          <h3>Trading System</h3>
+          <p>Trade with other players using our secure and balanced trading mechanics.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">🏠</div>
+          <h3>Survival Gameplay</h3>
+          <p>Experience classic survival gameplay with enhanced features and mechanics.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">📈</div>
+          <h3>Progression</h3>
+          <p>Grind money and progress through ranks to unlock exclusive perks and commands.</p>
+        </div>
+        <div class="feature-card reveal">
+          <div class="feature-icon">⚔️</div>
+          <h3>Balanced PvP</h3>
+          <p>Engage in fair and balanced PvP combat with other players.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ranks Section -->
+  <section id="ranks" class="ranks-section">
+    <div class="container">
+      <h2 class="section-title reveal">Rank Overview</h2>
+      <p class="section-subtitle reveal">All ranks are valid for 30 days</p>
+      <div class="ranks-grid" id="ranks-grid">
+        <!-- Ranks will be loaded dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Discord CTA Section -->
+  <section class="discord-section">
+    <div class="container">
+      <div class="discord-content reveal">
+        <h2>Join Our Community</h2>
+        <p>Connect with other players, get support, and stay updated with the latest news.</p>
+        <a href="https://discord.gg/XaUBr97NUW" class="btn btn-discord-large" target="_blank">Join Discord</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <img src="logo.png" alt="CubynSMP">
+          <span>CubynSMP</span>
+        </div>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#status">Status</a>
+          <a href="#ranks">Ranks</a>
+          <a href="https://discord.gg/XaUBr97NUW" target="_blank">Discord</a>
+          <a href="login.html">Admin</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 CubynSMP. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
